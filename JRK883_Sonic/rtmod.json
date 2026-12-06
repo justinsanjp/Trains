@@ -1,0 +1,1155 @@
+{
+  "manifest_version": 1,
+  "id": "JRK883_Sonic",
+  "name": "JR Kyushu 883 Sonic",
+  "display_name_en": "JR Kyushu 883 Sonic",
+  "author": "justinsanjp",
+  "version": "1.0.0",
+  "kind": "train",
+  "profile": "runtime",
+  "built_by": "RTTrainForge",
+  "source_models": [
+    "jrk_kumoha883.obj",
+    "jrk_moha883.obj",
+    "jrk_saha883.obj",
+    "jrk_kuroha882.obj"
+  ],
+  "train": {
+    "class_colour": "#C8C8C8",
+    "physics": {
+      "CONS_MaxSpeed": 110.0,
+      "CONS_MaxAccel": 2.2,
+      "CONS_BrakeMultipler": 1.0,
+      "CONS_BrakeResponseTime": 0.6,
+      "CONS_BrakeRegTime": 0.4,
+      "CONS_UseElectricCommand": false,
+      "Cons_Throttle_Max": 5,
+      "Cons_Brake_Max": 8,
+      "Cons_MR_Max": 880.0,
+      "Cons_MR_Min": 750.0,
+      "Cons_BC_Max": 440.0
+    },
+    "consist": [
+      "Kumoha883",
+      "Moha883",
+      "Saha883",
+      "Kuroha882"
+    ],
+    "base_train": "DC8500-4Cars",
+    "cars": [
+      {
+        "id": "Kumoha883",
+        "meshes": {
+          "Base_CHASIS": "meshes/Kumoha883/body.rtmesh",
+          "BaseDoorLL": "meshes/Kumoha883/door_LL.rtmesh",
+          "BaseDoorRL": "meshes/Kumoha883/door_RL.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Kumoha883/bogie.rtmesh",
+          "glass": "meshes/Kumoha883/glass.rtmesh",
+          "headlight": "meshes/Kumoha883/headlight.rtmesh",
+          "interior": "meshes/Kumoha883/interior.rtmesh",
+          "misc": "meshes/Kumoha883/misc.rtmesh",
+          "seat": "meshes/Kumoha883/seat.rtmesh",
+          "taillight": "meshes/Kumoha883/taillight.rtmesh",
+          "wiper": "meshes/Kumoha883/wiper.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Kumoha883/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -680.75,
+                -133.66285,
+                114.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Kumoha883/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -680.75,
+                133.663,
+                114.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -680.75,
+              143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -680.75,
+              -143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1099.25,
+            -143.5,
+            -93.0
+          ],
+          "max": [
+            1099.25,
+            143.5,
+            296.5
+          ],
+          "length_cm": 2198.5,
+          "width_cm": 287.0,
+          "height_cm": 389.5
+        },
+        "textures": {
+          "Alu-S": "textures/kumoha_albedo.png",
+          "Grass-B": "textures/kumoha_albedo.png",
+          "Grass-C": "textures/kumoha_albedo.png",
+          "JNR-Cr12": "textures/kumoha_albedo.png",
+          "P-DGra": "textures/kumoha_albedo.png",
+          "P-Gra1": "textures/kumoha_albedo.png",
+          "P-LBra": "textures/kumoha_albedo.png",
+          "P-SB": "textures/kumoha_albedo.png",
+          "P-Whi": "textures/kumoha_albedo.png",
+          "P-Yel": "textures/kumoha_albedo.png",
+          "P-red1": "textures/kumoha_albedo.png",
+          "S-Alu": "textures/883seat_albedo.png",
+          "S-DGra": "textures/883seat_albedo.png",
+          "S-Gra1": "textures/883seat_albedo.png",
+          "S-LBra": "textures/883seat_albedo.png",
+          "S-Whi": "textures/883seat_albedo.png",
+          "SUS": "textures/kumoha_albedo.png",
+          "Si-SB": "textures/883sign.png",
+          "Si-SUS": "textures/883sign.png",
+          "a_SUS": "textures/883ac_albedo.png",
+          "b-DGra": "textures/883bogie_albedo.png",
+          "b-Gra1": "textures/883bogie_albedo.png",
+          "b-LBra": "textures/883bogie_albedo.png",
+          "blue": "textures/883seat_albedo.png",
+          "green": "textures/883seat_albedo.png",
+          "red": "textures/883seat_albedo.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1099.25,
+              -143.5,
+              -20.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1099.25,
+              -143.5,
+              276.5
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1099.25,
+              131.5,
+              0.0
+            ],
+            "max": [
+              -780.75,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -580.75,
+              131.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1099.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -780.75,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -580.75,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1087.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1099.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -1087.25,
+              -70.0,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1099.25,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -1087.25,
+              143.5,
+              296.5
+            ]
+          }
+        ],
+        "cab_end": "+x",
+        "triangles": 115320,
+        "vertices": 345960
+      },
+      {
+        "id": "Moha883",
+        "meshes": {
+          "Base_CHASIS": "meshes/Moha883/body.rtmesh",
+          "BaseDoorLL": "meshes/Moha883/door_LL.rtmesh",
+          "BaseDoorRL": "meshes/Moha883/door_RL.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Moha883/bogie.rtmesh",
+          "glass": "meshes/Moha883/glass.rtmesh",
+          "interior": "meshes/Moha883/interior.rtmesh",
+          "misc": "meshes/Moha883/misc.rtmesh",
+          "seat": "meshes/Moha883/seat.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Moha883/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -625.0,
+                -133.66285,
+                114.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Moha883/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -625.0,
+                133.663,
+                114.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -625.0,
+              143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -625.0,
+              -143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1043.5,
+            -143.5,
+            -93.0
+          ],
+          "max": [
+            1043.5,
+            143.5,
+            296.5
+          ],
+          "length_cm": 2087.0,
+          "width_cm": 287.0,
+          "height_cm": 389.5
+        },
+        "textures": {
+          "Alu-S": "textures/moha_albedo.png",
+          "Grass-B": "textures/moha_albedo.png",
+          "Grass-C": "textures/moha_albedo.png",
+          "JNR-Cr12": "textures/moha_albedo.png",
+          "P-DGra": "textures/moha_albedo.png",
+          "P-Gra1": "textures/moha_albedo.png",
+          "P-LBra": "textures/moha_albedo.png",
+          "P-SB": "textures/moha_albedo.png",
+          "P-red1": "textures/moha_albedo.png",
+          "S-Alu": "textures/883seat_albedo.png",
+          "S-DGra": "textures/883seat_albedo.png",
+          "S-Gra1": "textures/883seat_albedo.png",
+          "S-LBra": "textures/883seat_albedo.png",
+          "S-Whi": "textures/883seat_albedo.png",
+          "SUS": "textures/moha_albedo.png",
+          "Si-SUS": "textures/883sign.png",
+          "a_SUS": "textures/883ac_albedo.png",
+          "b-DGra": "textures/883bogie_albedo.png",
+          "b-Gra1": "textures/883bogie_albedo.png",
+          "b-LBra": "textures/883bogie_albedo.png",
+          "blue": "textures/883seat_albedo.png",
+          "green": "textures/883seat_albedo.png",
+          "red": "textures/883seat_albedo.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1043.5,
+              -143.5,
+              -20.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1043.5,
+              -143.5,
+              276.5
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1043.5,
+              131.5,
+              0.0
+            ],
+            "max": [
+              -725.0,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -525.0,
+              131.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1043.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -725.0,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -525.0,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1031.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              -70.0,
+              296.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1031.5,
+              70.0,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1043.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -1031.5,
+              -70.0,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1043.5,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -1031.5,
+              143.5,
+              296.5
+            ]
+          }
+        ],
+        "cab_end": "",
+        "triangles": 109869,
+        "vertices": 329607
+      },
+      {
+        "id": "Saha883",
+        "meshes": {
+          "Base_CHASIS": "meshes/Saha883/body.rtmesh",
+          "BaseDoorLL": "meshes/Saha883/door_LL.rtmesh",
+          "BaseDoorRL": "meshes/Saha883/door_RL.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Saha883/bogie.rtmesh",
+          "glass": "meshes/Saha883/glass.rtmesh",
+          "interior": "meshes/Saha883/interior.rtmesh",
+          "misc": "meshes/Saha883/misc.rtmesh",
+          "pantograph": "meshes/Saha883/pantograph.rtmesh",
+          "seat": "meshes/Saha883/seat.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Saha883/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -625.0,
+                -133.66285,
+                114.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Saha883/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -625.0,
+                133.663,
+                114.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -625.0,
+              143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -625.0,
+              -143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1043.5,
+            -143.5,
+            -93.0
+          ],
+          "max": [
+            1043.5,
+            143.5,
+            500.0
+          ],
+          "length_cm": 2087.0,
+          "width_cm": 287.0,
+          "height_cm": 593.0
+        },
+        "textures": {
+          "Alu-S": "textures/saha_albedo.png",
+          "Grass-B": "textures/saha_albedo.png",
+          "Grass-C": "textures/saha_albedo.png",
+          "JNR-Cr12": "textures/saha_albedo.png",
+          "P-DGra": "textures/saha_albedo.png",
+          "P-Gra1": "textures/saha_albedo.png",
+          "P-LBra": "textures/saha_albedo.png",
+          "P-SB": "textures/saha_albedo.png",
+          "P-red1": "textures/saha_albedo.png",
+          "Pa-Gra1": "textures/883panta_albedo.png",
+          "Pa-Grass-B": "textures/883panta_albedo.png",
+          "Pa-LBra": "textures/883panta_albedo.png",
+          "Pa-LGre1": "textures/883panta_albedo.png",
+          "Pa-SUS": "textures/883panta_albedo.png",
+          "S-Alu": "textures/883seat_albedo.png",
+          "S-DGra": "textures/883seat_albedo.png",
+          "S-Gra1": "textures/883seat_albedo.png",
+          "S-LBra": "textures/883seat_albedo.png",
+          "S-Whi": "textures/883seat_albedo.png",
+          "SUS": "textures/saha_albedo.png",
+          "Si-SUS": "textures/883sign.png",
+          "a_SUS": "textures/883ac_albedo.png",
+          "b-DGra": "textures/883bogie_albedo.png",
+          "b-Gra1": "textures/883bogie_albedo.png",
+          "b-LBra": "textures/883bogie_albedo.png",
+          "blue": "textures/883seat_albedo.png",
+          "bronze": "textures/883panta_albedo.png",
+          "green": "textures/883seat_albedo.png",
+          "red": "textures/883seat_albedo.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1043.5,
+              -143.5,
+              -20.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1043.5,
+              -143.5,
+              480.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              500.0
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1043.5,
+              131.5,
+              0.0
+            ],
+            "max": [
+              -725.0,
+              143.5,
+              500.0
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -525.0,
+              131.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              500.0
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1043.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -725.0,
+              -131.5,
+              500.0
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -525.0,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              -131.5,
+              500.0
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1031.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              -70.0,
+              500.0
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1031.5,
+              70.0,
+              0.0
+            ],
+            "max": [
+              1043.5,
+              143.5,
+              500.0
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1043.5,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -1031.5,
+              -70.0,
+              500.0
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1043.5,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -1031.5,
+              143.5,
+              500.0
+            ]
+          }
+        ],
+        "cab_end": "",
+        "triangles": 141416,
+        "vertices": 424248
+      },
+      {
+        "id": "Kuroha882",
+        "meshes": {
+          "Base_CHASIS": "meshes/Kuroha882/body.rtmesh",
+          "BaseDoorLL": "meshes/Kuroha882/door_LL.rtmesh",
+          "BaseDoorRL": "meshes/Kuroha882/door_RL.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Kuroha882/bogie.rtmesh",
+          "glass": "meshes/Kuroha882/glass.rtmesh",
+          "headlight": "meshes/Kuroha882/headlight.rtmesh",
+          "interior": "meshes/Kuroha882/interior.rtmesh",
+          "misc": "meshes/Kuroha882/misc.rtmesh",
+          "seat": "meshes/Kuroha882/seat.rtmesh",
+          "taillight": "meshes/Kuroha882/taillight.rtmesh",
+          "wiper": "meshes/Kuroha882/wiper.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Kuroha882/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -355.75,
+                -133.66285,
+                114.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Kuroha882/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 100.0,
+            "leaf_count": 1,
+            "closed_centres": [
+              [
+                -355.75,
+                133.663,
+                114.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -355.75,
+              143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -355.75,
+              -143.2,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1099.25,
+            -143.5,
+            -93.0
+          ],
+          "max": [
+            1099.25,
+            143.5,
+            296.5
+          ],
+          "length_cm": 2198.5,
+          "width_cm": 287.0,
+          "height_cm": 389.5
+        },
+        "textures": {
+          "Alu-S": "textures/kuroha_albedo.png",
+          "Grass-B": "textures/kuroha_albedo.png",
+          "Grass-C": "textures/kuroha_albedo.png",
+          "JNR-Cr12": "textures/kuroha_albedo.png",
+          "P-DGra": "textures/kuroha_albedo.png",
+          "P-Gra1": "textures/kuroha_albedo.png",
+          "P-LBra": "textures/kuroha_albedo.png",
+          "P-Ok": "textures/kuroha_albedo.png",
+          "P-SB": "textures/kuroha_albedo.png",
+          "P-Whi": "textures/kuroha_albedo.png",
+          "P-Yel": "textures/kuroha_albedo.png",
+          "P-red1": "textures/kuroha_albedo.png",
+          "S-Alu": "textures/883seat_albedo.png",
+          "S-DGra": "textures/883seat_albedo.png",
+          "S-Gra1": "textures/883seat_albedo.png",
+          "S-LBra": "textures/883seat_albedo.png",
+          "S-Whi": "textures/883seat_albedo.png",
+          "S2-Alu": "textures/882seat_albedo.png",
+          "S2-DGra": "textures/882seat_albedo.png",
+          "S2-Gra1": "textures/882seat_albedo.png",
+          "S2-LBra": "textures/882seat_albedo.png",
+          "S2-Whi": "textures/882seat_albedo.png",
+          "S2-blue": "textures/882seat_albedo.png",
+          "S2-green": "textures/882seat_albedo.png",
+          "S2-red": "textures/882seat_albedo.png",
+          "SUS": "textures/kuroha_albedo.png",
+          "Si-SB": "textures/kuroha_sign_albedo.png",
+          "Si-SUS": "textures/kuroha_sign_albedo.png",
+          "a_SUS": "textures/883ac_albedo.png",
+          "b-DGra": "textures/883bogie_albedo.png",
+          "b-Gra1": "textures/883bogie_albedo.png",
+          "b-LBra": "textures/883bogie_albedo.png",
+          "blue": "textures/883seat_albedo.png",
+          "green": "textures/883seat_albedo.png",
+          "red": "textures/883seat_albedo.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1099.25,
+              -143.5,
+              -20.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1099.25,
+              -143.5,
+              276.5
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1099.25,
+              131.5,
+              0.0
+            ],
+            "max": [
+              -455.75,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -255.75,
+              131.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1099.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -455.75,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -255.75,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              -131.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1087.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              1099.25,
+              143.5,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1099.25,
+              -143.5,
+              0.0
+            ],
+            "max": [
+              -1087.25,
+              -70.0,
+              296.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1099.25,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -1087.25,
+              143.5,
+              296.5
+            ]
+          }
+        ],
+        "cab_end": "+x",
+        "triangles": 110432,
+        "vertices": 331296
+      }
+    ],
+    "cab_camera_shift_cm": -60
+  },
+  "textures": {
+    "Alu-S": "textures/kuroha_albedo.png",
+    "Grass-B": "textures/kuroha_albedo.png",
+    "Grass-C": "textures/kuroha_albedo.png",
+    "JNR-Cr12": "textures/kuroha_albedo.png",
+    "P-DGra": "textures/kuroha_albedo.png",
+    "P-Gra1": "textures/kuroha_albedo.png",
+    "P-LBra": "textures/kuroha_albedo.png",
+    "P-SB": "textures/kuroha_albedo.png",
+    "P-Whi": "textures/kuroha_albedo.png",
+    "P-Yel": "textures/kuroha_albedo.png",
+    "P-red1": "textures/kuroha_albedo.png",
+    "S-Alu": "textures/883seat_albedo.png",
+    "S-DGra": "textures/883seat_albedo.png",
+    "S-Gra1": "textures/883seat_albedo.png",
+    "S-LBra": "textures/883seat_albedo.png",
+    "S-Whi": "textures/883seat_albedo.png",
+    "SUS": "textures/kuroha_albedo.png",
+    "Si-SB": "textures/kuroha_sign_albedo.png",
+    "Si-SUS": "textures/kuroha_sign_albedo.png",
+    "a_SUS": "textures/883ac_albedo.png",
+    "b-DGra": "textures/883bogie_albedo.png",
+    "b-Gra1": "textures/883bogie_albedo.png",
+    "b-LBra": "textures/883bogie_albedo.png",
+    "blue": "textures/883seat_albedo.png",
+    "green": "textures/883seat_albedo.png",
+    "red": "textures/883seat_albedo.png",
+    "Pa-Gra1": "textures/883panta_albedo.png",
+    "Pa-Grass-B": "textures/883panta_albedo.png",
+    "Pa-LBra": "textures/883panta_albedo.png",
+    "Pa-LGre1": "textures/883panta_albedo.png",
+    "Pa-SUS": "textures/883panta_albedo.png",
+    "bronze": "textures/883panta_albedo.png",
+    "P-Ok": "textures/kuroha_albedo.png",
+    "S2-Alu": "textures/882seat_albedo.png",
+    "S2-DGra": "textures/882seat_albedo.png",
+    "S2-Gra1": "textures/882seat_albedo.png",
+    "S2-LBra": "textures/882seat_albedo.png",
+    "S2-Whi": "textures/882seat_albedo.png",
+    "S2-blue": "textures/882seat_albedo.png",
+    "S2-green": "textures/882seat_albedo.png",
+    "S2-red": "textures/882seat_albedo.png"
+  },
+  "build_report": {
+    "notes": [
+      "Kumoha883: front end closed: the cab is there",
+      "Kumoha883: rear end open over 140 cm for the gangway",
+      "Kumoha883: body not named; using the largest part 'bogieF' (23402 tris)",
+      "Kumoha883: 2 door leaf/leaves detected geometrically",
+      "Kumoha883: doorways rebuilt from 2 assigned opening(s)",
+      "Moha883: front end open over 140 cm for the gangway",
+      "Moha883: rear end open over 140 cm for the gangway",
+      "Moha883: body not named; using the largest part 'bogieF' (23402 tris)",
+      "Moha883: 2 door leaf/leaves detected geometrically",
+      "Moha883: doorways rebuilt from 2 assigned opening(s)",
+      "Saha883: front end open over 140 cm for the gangway",
+      "Saha883: rear end open over 140 cm for the gangway",
+      "Saha883: body not named; using the largest part 'panta' (33086 tris)",
+      "Saha883: 2 door leaf/leaves detected geometrically",
+      "Saha883: doorways rebuilt from 2 assigned opening(s)",
+      "Kuroha882: front end closed: the cab is there",
+      "Kuroha882: rear end open over 140 cm for the gangway",
+      "Kuroha882: body not named; using the largest part 'bogieF' (23402 tris)",
+      "Kuroha882: 2 door leaf/leaves detected geometrically",
+      "Kuroha882: doorways rebuilt from 2 assigned opening(s)"
+    ],
+    "warnings": [],
+    "triangles": 477037,
+    "vertices": 1431111
+  }
+}

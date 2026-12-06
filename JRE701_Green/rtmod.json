@@ -1,0 +1,1358 @@
+{
+  "manifest_version": 1,
+  "id": "jre701_green",
+  "name": "JR East 701 (green)",
+  "display_name_en": "JR East 701 (green)",
+  "author": "justinsanjp",
+  "version": "1.0.0",
+  "kind": "train",
+  "profile": "runtime",
+  "built_by": "RTTrainForge",
+  "source_models": [
+    "cab_front.obj",
+    "passenger.obj",
+    "cab_rear.obj"
+  ],
+  "train": {
+    "class_colour": "#C8C8C8",
+    "physics": {
+      "CONS_MaxSpeed": 110.0,
+      "CONS_MaxAccel": 2.2,
+      "CONS_BrakeMultipler": 1.0,
+      "CONS_BrakeResponseTime": 0.6,
+      "CONS_BrakeRegTime": 0.4,
+      "CONS_UseElectricCommand": false,
+      "Cons_Throttle_Max": 5,
+      "Cons_Brake_Max": 8,
+      "Cons_MR_Max": 880.0,
+      "Cons_MR_Min": 750.0,
+      "Cons_BC_Max": 440.0
+    },
+    "consist": [
+      "Mc701_106",
+      "T700_1001",
+      "Tc700_106"
+    ],
+    "base_train": "HR1500-3Cars",
+    "cars": [
+      {
+        "id": "Mc701_106",
+        "meshes": {
+          "Base_CHASIS": "meshes/Mc701_106/body.rtmesh",
+          "BaseDoorLL": "meshes/Mc701_106/door_LL.rtmesh",
+          "BaseDoorLR": "meshes/Mc701_106/door_LR.rtmesh",
+          "BaseDoorRL": "meshes/Mc701_106/door_RL.rtmesh",
+          "BaseDoorRR": "meshes/Mc701_106/door_RR.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Mc701_106/bogie.rtmesh",
+          "glass": "meshes/Mc701_106/glass.rtmesh",
+          "headlight": "meshes/Mc701_106/headlight.rtmesh",
+          "interior": "meshes/Mc701_106/interior.rtmesh",
+          "misc": "meshes/Mc701_106/misc.rtmesh",
+          "pantograph": "meshes/Mc701_106/pantograph.rtmesh",
+          "seat": "meshes/Mc701_106/seat.rtmesh",
+          "taillight": "meshes/Mc701_106/taillight.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Mc701_106/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -752.7500499999999,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                -42.75020000000018,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                667.2498499999999,
+                -136.4999,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorLR",
+            "mesh": "meshes/Mc701_106/door_LR.rtmesh",
+            "side": "L",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -687.7501,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                22.249950000000126,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                732.2497999999998,
+                -136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Mc701_106/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -752.7500499999999,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                -42.75020000000018,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                667.2498499999999,
+                136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRR",
+            "mesh": "meshes/Mc701_106/door_RR.rtmesh",
+            "side": "R",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -687.7501,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                22.249950000000126,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                732.2497999999998,
+                136.4999,
+                107.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -720.25,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              -10.25,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              699.75,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -720.25,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -10.25,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              699.75,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1015.25,
+            -145.0,
+            -118.94
+          ],
+          "max": [
+            1015.25,
+            145.0,
+            502.2
+          ],
+          "length_cm": 2030.5,
+          "width_cm": 290.0,
+          "height_cm": 621.14
+        },
+        "textures": {
+          "JRE_Mc701_106_tex": "textures/JRE_Mc701_106_tex.png",
+          "JRE_Series701_Interior_tex.007": "textures/JRE_Series701_Interior_tex.png",
+          "JRE_Series701_LightWindow_tex.007": "textures/JRE_Mc701_14_tex.png",
+          "JRE_Series701_RollSign_Local.007": "textures/JRE_Series701_RollSign_Local.png",
+          "JRE_Series701_Window_tex.007": "textures/JRE_Series701_Window_tex.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1015.25,
+              -145.0,
+              -20.0
+            ],
+            "max": [
+              1015.25,
+              145.0,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1015.25,
+              -145.0,
+              482.2
+            ],
+            "max": [
+              1015.25,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1015.25,
+              133.0,
+              0.0
+            ],
+            "max": [
+              -817.75,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -622.75,
+              133.0,
+              0.0
+            ],
+            "max": [
+              -107.75,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              87.25,
+              133.0,
+              0.0
+            ],
+            "max": [
+              602.25,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              797.25,
+              133.0,
+              0.0
+            ],
+            "max": [
+              1015.25,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1015.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -817.75,
+              -133.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -622.75,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -107.75,
+              -133.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              87.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              602.25,
+              -133.0,
+              502.2
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              797.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              1015.25,
+              -133.0,
+              502.2
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1003.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              1015.25,
+              145.0,
+              502.2
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1015.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -1003.25,
+              -70.0,
+              502.2
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1015.25,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -1003.25,
+              145.0,
+              502.2
+            ]
+          }
+        ],
+        "cab_end": "+x",
+        "triangles": 56325,
+        "vertices": 71901
+      },
+      {
+        "id": "T700_1001",
+        "meshes": {
+          "Base_CHASIS": "meshes/T700_1001/body.rtmesh",
+          "BaseDoorLL": "meshes/T700_1001/door_LL.rtmesh",
+          "BaseDoorLR": "meshes/T700_1001/door_LR.rtmesh",
+          "BaseDoorRL": "meshes/T700_1001/door_RL.rtmesh",
+          "BaseDoorRR": "meshes/T700_1001/door_RR.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/T700_1001/bogie.rtmesh",
+          "glass": "meshes/T700_1001/glass.rtmesh",
+          "interior": "meshes/T700_1001/interior.rtmesh",
+          "misc": "meshes/T700_1001/misc.rtmesh",
+          "seat": "meshes/T700_1001/seat.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/T700_1001/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -742.5,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                -32.49995000000001,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                677.5,
+                -136.4999,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorLR",
+            "mesh": "meshes/T700_1001/door_LR.rtmesh",
+            "side": "L",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -677.49995,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                32.5,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                742.5000500000001,
+                -136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/T700_1001/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -742.5,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                -32.49995000000001,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                677.5,
+                136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRR",
+            "mesh": "meshes/T700_1001/door_RR.rtmesh",
+            "side": "R",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -677.49995,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                32.5,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                742.5000500000001,
+                136.4999,
+                107.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -710.0,
+              141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              0.0,
+              141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              710.0,
+              141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -710.0,
+              -141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              0.0,
+              -141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              710.0,
+              -141.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1005.0,
+            -143.0,
+            -91.5
+          ],
+          "max": [
+            1005.0,
+            143.0,
+            312.5
+          ],
+          "length_cm": 2010.0,
+          "width_cm": 286.0,
+          "height_cm": 404.0
+        },
+        "textures": {
+          "JRE_Series701_Interior_tex.009": "textures/JRE_Series701_Interior_tex.png",
+          "JRE_Series701_LightWindow_tex.009": "textures/JRE_Mc701_14_tex.png",
+          "JRE_Series701_Window_tex.009": "textures/JRE_Series701_Window_tex.png",
+          "JRE_T700_1001_tex": "textures/JRE_T700_1001_tex.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1005.0,
+              -143.0,
+              -20.0
+            ],
+            "max": [
+              1005.0,
+              143.0,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1005.0,
+              -143.0,
+              292.5
+            ],
+            "max": [
+              1005.0,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1005.0,
+              131.0,
+              0.0
+            ],
+            "max": [
+              -807.5,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -612.5,
+              131.0,
+              0.0
+            ],
+            "max": [
+              -97.5,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              97.5,
+              131.0,
+              0.0
+            ],
+            "max": [
+              612.5,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              807.5,
+              131.0,
+              0.0
+            ],
+            "max": [
+              1005.0,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1005.0,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              -807.5,
+              -131.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -612.5,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              -97.5,
+              -131.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              97.5,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              612.5,
+              -131.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              807.5,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              1005.0,
+              -131.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              993.0,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              1005.0,
+              -70.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              993.0,
+              70.0,
+              0.0
+            ],
+            "max": [
+              1005.0,
+              143.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1005.0,
+              -143.0,
+              0.0
+            ],
+            "max": [
+              -993.0,
+              -70.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1005.0,
+              70.0,
+              0.0
+            ],
+            "max": [
+              -993.0,
+              143.0,
+              312.5
+            ]
+          }
+        ],
+        "cab_end": "",
+        "triangles": 30682,
+        "vertices": 38770
+      },
+      {
+        "id": "Tc700_106",
+        "meshes": {
+          "Base_CHASIS": "meshes/Tc700_106/body.rtmesh",
+          "BaseDoorLL": "meshes/Tc700_106/door_LL.rtmesh",
+          "BaseDoorLR": "meshes/Tc700_106/door_LR.rtmesh",
+          "BaseDoorRL": "meshes/Tc700_106/door_RL.rtmesh",
+          "BaseDoorRR": "meshes/Tc700_106/door_RR.rtmesh"
+        },
+        "aux_meshes": {
+          "bogie": "meshes/Tc700_106/bogie.rtmesh",
+          "glass": "meshes/Tc700_106/glass.rtmesh",
+          "headlight": "meshes/Tc700_106/headlight.rtmesh",
+          "interior": "meshes/Tc700_106/interior.rtmesh",
+          "misc": "meshes/Tc700_106/misc.rtmesh",
+          "seat": "meshes/Tc700_106/seat.rtmesh",
+          "taillight": "meshes/Tc700_106/taillight.rtmesh"
+        },
+        "doors": [
+          {
+            "component": "BaseDoorLL",
+            "mesh": "meshes/Tc700_106/door_LL.rtmesh",
+            "side": "L",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -733.25,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                -23.250000000000057,
+                -136.4999,
+                107.50004999999999
+              ],
+              [
+                686.75,
+                -136.4999,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorLR",
+            "mesh": "meshes/Tc700_106/door_LR.rtmesh",
+            "side": "L",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -668.25,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                41.74999999999994,
+                -136.7499,
+                107.50004999999999
+              ],
+              [
+                751.75,
+                -136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRL",
+            "mesh": "meshes/Tc700_106/door_RL.rtmesh",
+            "side": "R",
+            "leaf": "L",
+            "slide_axis": [
+              -1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -733.25,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                -23.250000000000057,
+                136.7499,
+                107.50004999999999
+              ],
+              [
+                686.75,
+                136.7499,
+                107.50004999999999
+              ]
+            ]
+          },
+          {
+            "component": "BaseDoorRR",
+            "mesh": "meshes/Tc700_106/door_RR.rtmesh",
+            "side": "R",
+            "leaf": "R",
+            "slide_axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "travel_cm": 65.0,
+            "leaf_count": 3,
+            "closed_centres": [
+              [
+                -668.25,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                41.74999999999994,
+                136.4999,
+                107.50004999999999
+              ],
+              [
+                751.75,
+                136.4999,
+                107.50004999999999
+              ]
+            ]
+          }
+        ],
+        "boarding_sockets": [
+          {
+            "side": "L",
+            "location": [
+              -700.75,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              9.25,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "L",
+            "location": [
+              719.25,
+              143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              -700.75,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              9.25,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          },
+          {
+            "side": "R",
+            "location": [
+              719.25,
+              -143.5,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              90.0,
+              0.0
+            ]
+          }
+        ],
+        "bounds": {
+          "min": [
+            -1014.25,
+            -145.0,
+            -118.94
+          ],
+          "max": [
+            1014.25,
+            145.0,
+            312.5
+          ],
+          "length_cm": 2028.5,
+          "width_cm": 290.0,
+          "height_cm": 431.44
+        },
+        "textures": {
+          "JRE_Series701_Interior_tex.018": "textures/JRE_Series701_Interior_tex.png",
+          "JRE_Series701_LightWindow_tex.018": "textures/JRE_Mc701_14_tex.png",
+          "JRE_Series701_RollSign_Local.015": "textures/JRE_Series701_RollSign_Local.png",
+          "JRE_Series701_Window_tex.018": "textures/JRE_Series701_Window_tex.png",
+          "JRE_Tc700_106_tex": "textures/JRE_Tc700_106_tex.png"
+        },
+        "collision": [
+          {
+            "role": "floor",
+            "min": [
+              -1014.25,
+              -145.0,
+              -20.0
+            ],
+            "max": [
+              1014.25,
+              145.0,
+              0.0
+            ]
+          },
+          {
+            "role": "roof",
+            "min": [
+              -1014.25,
+              -145.0,
+              292.5
+            ],
+            "max": [
+              1014.25,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -1014.25,
+              133.0,
+              0.0
+            ],
+            "max": [
+              -798.25,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              -603.25,
+              133.0,
+              0.0
+            ],
+            "max": [
+              -88.25,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              106.75,
+              133.0,
+              0.0
+            ],
+            "max": [
+              621.75,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_L",
+            "min": [
+              816.75,
+              133.0,
+              0.0
+            ],
+            "max": [
+              1014.25,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -1014.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -798.25,
+              -133.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              -603.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -88.25,
+              -133.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              106.75,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              621.75,
+              -133.0,
+              312.5
+            ]
+          },
+          {
+            "role": "wall_R",
+            "min": [
+              816.75,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              1014.25,
+              -133.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1002.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              1014.25,
+              -70.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_front",
+            "min": [
+              1002.25,
+              70.0,
+              0.0
+            ],
+            "max": [
+              1014.25,
+              145.0,
+              312.5
+            ]
+          },
+          {
+            "role": "end_rear",
+            "min": [
+              -1014.25,
+              -145.0,
+              0.0
+            ],
+            "max": [
+              -1002.25,
+              145.0,
+              312.5
+            ]
+          }
+        ],
+        "cab_end": "-x",
+        "triangles": 36932,
+        "vertices": 49496
+      }
+    ],
+    "sounds": {
+      "loops": [
+        {
+          "file": "sounds/01_loop_idle_standstill.wav",
+          "upto_kmh": 0
+        },
+        {
+          "file": "sounds/02_loop_low_speed_maneuver.wav",
+          "upto_kmh": 25
+        },
+        {
+          "file": "sounds/03_loop_mid_cruise.wav",
+          "upto_kmh": 80
+        },
+        {
+          "file": "sounds/04_loop_high_speed_cruise.wav",
+          "upto_kmh": 140
+        }
+      ],
+      "volume": 2.5
+    }
+  },
+  "textures": {
+    "JRE_Mc701_106_tex": "textures/JRE_Mc701_106_tex.png",
+    "JRE_Series701_Interior_tex.007": "textures/JRE_Series701_Interior_tex.png",
+    "JRE_Series701_LightWindow_tex.007": "textures/JRE_Mc701_14_tex.png",
+    "JRE_Series701_RollSign_Local.007": "textures/JRE_Series701_RollSign_Local.png",
+    "JRE_Series701_Window_tex.007": "textures/JRE_Series701_Window_tex.png",
+    "JRE_Series701_Interior_tex.009": "textures/JRE_Series701_Interior_tex.png",
+    "JRE_Series701_LightWindow_tex.009": "textures/JRE_Mc701_14_tex.png",
+    "JRE_Series701_Window_tex.009": "textures/JRE_Series701_Window_tex.png",
+    "JRE_T700_1001_tex": "textures/JRE_T700_1001_tex.png",
+    "JRE_Series701_Interior_tex.018": "textures/JRE_Series701_Interior_tex.png",
+    "JRE_Series701_LightWindow_tex.018": "textures/JRE_Mc701_14_tex.png",
+    "JRE_Series701_RollSign_Local.015": "textures/JRE_Series701_RollSign_Local.png",
+    "JRE_Series701_Window_tex.018": "textures/JRE_Series701_Window_tex.png",
+    "JRE_Tc700_106_tex": "textures/JRE_Tc700_106_tex.png"
+  },
+  "build_report": {
+    "notes": [
+      "Mc701_106: front end closed: the cab is there",
+      "Mc701_106: rear end open over 140 cm for the gangway",
+      "Mc701_106: 8 pre-merged door leaf group(s) taken from the DoorFr/DoorRe naming style",
+      "Mc701_106: doorways rebuilt from 6 assigned opening(s)",
+      "T700_1001: front end open over 140 cm for the gangway",
+      "T700_1001: rear end open over 140 cm for the gangway",
+      "T700_1001: 8 pre-merged door leaf group(s) taken from the DoorFr/DoorRe naming style",
+      "T700_1001: doorways rebuilt from 6 assigned opening(s)",
+      "Tc700_106: front end open over 140 cm for the gangway",
+      "Tc700_106: rear end closed: the cab is there",
+      "Tc700_106: 8 pre-merged door leaf group(s) taken from the DoorFr/DoorRe naming style",
+      "Tc700_106: doorways rebuilt from 6 assigned opening(s)"
+    ],
+    "warnings": [],
+    "triangles": 123939,
+    "vertices": 160167
+  }
+}
