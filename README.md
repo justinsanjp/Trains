@@ -3,6 +3,14 @@
 Train mods for RTModLoader, published as a separate repository from the loader.
 Each train is kept in its own folder and covered by the single shared `LICENSE`.
 
+
+## Requirements
+
+The following software is required to use these train mods:
+
+- **Modloader:** [RTModLoader](https://github.com/justinsanjp/RunningTrain-Modloader)
+- **Base Game:** [RUNNING TRAIN (走ル列車)](https://store.steampowered.com/app/4630570/RUNNING_TRAIN_%E8%B5%B0%E3%83%AB%E5%88%97%E8%BB%8A/)
+
 ## Included trains
 
 - **JR East 701 (green)** — `JRE701_Green`
